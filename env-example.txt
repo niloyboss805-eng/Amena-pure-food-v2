@@ -1,0 +1,7 @@
+# These are the "Environment Variables" you enter in Render (see README.md).
+# Do NOT put real passwords in GitHub. Enter them only inside Render.
+
+DATABASE_URL=postgresql://user:password@host/dbname?sslmode=require
+ADMIN_USERNAME=owner
+ADMIN_PASSWORD=choose-a-long-strong-password
+SESSION_SECRET=type-a-long-random-text-at-least-32-characters
